@@ -1,0 +1,291 @@
+/* header start */
+ul, ol, li{
+list-style: none;
+}
+a{
+text-decoration: none;
+}
+.menu > li{
+display: inline-block;
+position: relative;
+}
+.menu > li > ol{
+position: absolute;
+padding-left: 0;
+display: none;
+}
+.menu > li:hover > ol{
+display: block;
+}
+.menu a{
+display: block;
+color: white;
+background-color: darkblue;
+width: 100px;
+text-align: center;
+height: 40px;
+padding-top: 10px;
+box-sizing: border-box;
+border-radius: 15%;
+}
+.menu a:hover{
+background-color: rgb(255, 243, 182);
+color: black;
+transition: 0.7s;
+}
+.menu{
+margin: 0 auto;
+width: 500px;
+}
+body{
+background: url('../img/Gray.jpg') no-repeat;
+background-attachment: fixed;
+background-size: 100%;
+}
+a{
+color: gold;
+}
+/* header end */
+/* Contact start */
+.contact > a{
+display: block;
+width: 100%;
+height: 100%;
+}
+.contact2 > a{
+display: block;
+width: 100%;
+height: 100%;
+}
+.contact3 > a{
+display: block;
+width: 100%;
+height: 100%;
+}
+.contact4 > a{
+display: block;
+width: 100%;
+height: 100%;
+}
+.contact{
+background-image: url('../img/НФС.png');
+width: 60px;
+height: 60px;
+display: inline-block;
+background-size: contain;
+margin-left: 1180px;
+}
+.contact2{
+background-image: url('../img/Фар край.png');
+width: 60px;
+height: 60px;
+background-size: contain;
+display: inline-block;
+}
+.contact3{
+background-image: url('../img/Половина життя.png');
+width: 60px;
+height: 60px;
+background-size: contain;
+display: inline-block;
+}
+.contact4{
+background-image: url('../img/Рафт.png');
+width: 60px;
+height: 60px;
+display: inline-block;
+background-size: contain;
+}
+/* Contact end */
+/* article start */
+article img{
+width: 380px;
+height: 180px;
+float: left;
+margin-right: 15px;
+}
+.game{
+clear: both;
+margin-bottom: 50px;
+}
+article{
+padding: 20px;
+}
+article p{
+color: snow;
+background-color: gray;
+}
+article p:hover{
+background-color: gainsboro;
+color: blue;
+transition: 1.1s;
+}
+.island:hover{
+background-color: rgb(0, 193, 0);
+color: rgb(0, 76, 255);
+transition: 1.1s;
+}
+.zombie:hover{
+background-color: black;
+color: orange;
+transition: 1.1s;
+}
+.ocean:hover{
+background-color: rgb(0, 208, 255);
+color: white;
+transition: 1.1s;
+}
+h2{
+background-color: goldenrod;
+color: silver;
+}
+.half2{
+background-color: aquamarine;
+color: gold;
+}
+.half3{
+background-color: orange;
+color: black;
+}
+.half4{
+background-color: skyblue;
+color: rgb(255, 252, 198);
+}
+/* article end /*
+/* section start */
+#form-images{
+margin-left: 50px;
+}
+label{
+color: white;
+}
+label~img{
+width: 250px;
+display: none;
+}
+#switch:checked~img{
+display: block;
+}
+label+img{
+border-radius: 50%;
+}
+label+img+img{
+border-radius: 50%;
+}
+label+img+img+img{
+border-radius: 50%;
+}
+q[title="цитата номер 1"]{
+color: cadetblue;
+}
+q[title="цитата номер 2"]{
+color: black;
+}
+q[title="цитата номер 3"]{
+color: aqua;
+}
+q[title="цитата номер 4"]{
+color: rgb(0, 175, 85);
+}
+a[href^="https"]{
+color:rgb(0, 208, 255)
+}
+a[href$=".com"]{
+color: coral;
+}
+a[href*="github"]{
+color: darkorange;
+}
+h2[class~="big"]{
+background-color: rgb(53, 53, 53);
+color: gold;
+padding: 3px;
+text-align: center;
+width: 200px;
+border-top-right-radius: 12px;
+border-bottom-left-radius: 12px;
+border-bottom-right-radius: 12px;
+border-top-left-radius: 12px;
+}
+#big.text{
+color: gray;
+}
+.text-1{
+text-align: left;
+}
+.text2{
+text-align: center;
+}
+.text3{
+text-align: left;
+}
+.text4{
+text-align: center;
+}
+p[class*="text"]{
+color: gold;
+}
+#form-images{
+margin-left: 50px;
+margin-bottom: 80px;
+}
+.skill-img{
+width: 50px;
+height: 45px;
+}
+.skills{
+min-height: 500px;
+display: flex;
+flex-wrap: wrap;
+flex-direction: row;
+color: white;
+}
+div[class^="skill"]{
+flex-basis: 250px;
+}
+.skill-1{
+text-align: center;
+}
+.skill-2{
+padding: 50px, 10px, 10px, 30px;
+background-image: url('../img/Banan.jpg') no-repeat;
+background-size: 40px;
+background-position: 80% 10px;
+background-color: coral;
+border-top-right-radius: 10%;
+border-bottom-left-radius: 10%;
+border-top-left-radius: 10%;
+border-bottom-right-radius: 10%;
+}
+.races{
+color: skyblue;
+background-color: darkblue;
+}
+.action{
+color: white;
+background-color: rgb(216, 204, 31);
+}
+.survival{
+color: rgb(201, 201, 0);
+background-color: cyan;
+}
+.horror{
+color: darkred;
+background-color: black;
+}
+.skill-2 > p{
+padding-top: 20px;
+text-align: justify;
+border-top: 3px solid white;
+color: red;
+}
+.skill-3{
+height: 300px;
+}
+.skill-3 img{
+width: 120%;
+height: 120%;
+border-top-right-radius: 30%;
+border-bottom-left-radius: 30%;
+}
+/* section end */
